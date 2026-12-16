@@ -1,7 +1,7 @@
 
 # Student API
 
-![Java CI](https://github.com/YOUR_USERNAME/studentapi/actions/workflows/ci.yml/badge.svg)
+![Java CI](https://github.com/MadhulathaThuraka/studentapi/actions/workflows/ci.yml/badge.svg)
 
 ## About
 A REST API built using Java and Spring Boot to manage tasks.
