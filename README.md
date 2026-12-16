@@ -1,6 +1,6 @@
 
 # Student API
-![Java CI](https://github.com/MadhulathaThuraka/studentapi/actions/workflows/ci.yml/badge.svg)
+![Java CI](https://github.com/MadhulathaThuraka/studentapi/actions/workflows/ci.yaml/badge.svg)
 
 ## About
 
